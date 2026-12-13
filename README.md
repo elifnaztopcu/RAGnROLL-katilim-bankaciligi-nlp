@@ -36,12 +36,6 @@ To ensure strict financial data privacy and zero third-party vendor lock-in, all
 
 ---
 
-## Screenshots & Demo
-- **Live Demo / Presentation Video:** [Presentation & Architecture Report](FINALRAPORU.md)
-- **Interface Preview:** Add your UI screenshot to `docs/preview.png` and link it via `![Platform Preview](docs/preview.png)`
-
----
-
 ## Project Structure
 - `src/` — Core NLP, RAG, and scraping source modules
 - `chroma_db/` — Local vector database storage
